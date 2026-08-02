@@ -12,7 +12,8 @@ from functools import wraps
 from datetime import datetime
 from collections import defaultdict
 from typing import Optional
-
+from dotenv import load_dotenv
+load_dotenv()
 import numpy as np
 import faiss
 import PyPDF2
